@@ -1,1 +1,17 @@
-const fs=require('fs');require('esbuild').buildSync({entryPoints:['src/main.jsx'],bundle:true,minify:true,format:'iife',outfile:'app.js',define:{'process.env.NODE_ENV':'"production"'}});let html=fs.readFileSync('index.html','utf8');html=html.replace(/<style>[\s\S]*?<\/style>/,'<style>'+fs.readFileSync('src/style.css','utf8')+'</style>');const start=html.indexOf('<script>'),end=html.lastIndexOf('</script>');html=html.slice(0,start)+'<script>'+fs.readFileSync('app.js','utf8').replace(/<\/script/gi,'<\\/script')+html.slice(end);fs.writeFileSync('index.html',html);
+// The approved redesign uses directly served static files, with no bundler.
+const fs = require('node:fs');
+const vm = require('node:vm');
+const {execFileSync} = require('node:child_process');
+process.chdir(__dirname);
+for (const file of ['index.html','app.css','app.js','data.js','logo.jpeg']) {
+  if (!fs.existsSync(file)) throw new Error('Missing file: ' + file);
+}
+execFileSync(process.execPath, ['--check', 'app.js'], {stdio:'inherit'});
+const ctx={window:{}};
+vm.runInNewContext(fs.readFileSync('data.js','utf8'),ctx,{filename:'data.js'});
+const properties=ctx.window.PROPERTIES;
+if (!Array.isArray(properties) || !properties.length) throw new Error('No properties');
+for(const p of properties) for(const image of [p.image,...p.photos.map(x=>x.image)]) {
+  if (!fs.existsSync(image)) throw new Error('Missing property photo: '+image);
+}
+console.log('Static website ready: '+properties.length+' property listings.');
