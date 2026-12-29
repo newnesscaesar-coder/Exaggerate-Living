@@ -67,6 +67,64 @@ window.PROPERTIES = [
     ]
   },
   {
+    "id": "EL-010",
+    "slug": "affordable-house-hoima-road",
+    "name": "Affordable House on Hoima Road",
+    "price": 480000000,
+    "type": "House",
+    "real": true,
+    "beds": null,
+    "baths": null,
+    "location": "Hoima Road",
+    "title": "Ready land title (seller supplied)",
+    "image": "properties/hoima-road/01.webp",
+    "photos": [
+      {
+        "image": "properties/hoima-road/01.webp",
+        "source": "Warm Modern Vanity Room.png",
+        "label": "Room with fitted vanity and ceiling lighting"
+      },
+      {
+        "image": "properties/hoima-road/02.webp",
+        "source": "Luxurious Geometric Tray Ceiling Room.png",
+        "label": "Interior with recessed ceiling lighting"
+      },
+      {
+        "image": "properties/hoima-road/03.webp",
+        "source": "Elegant Ivory Interior with Golden Chandelier.png",
+        "label": "Room with decorative ceiling and chandelier"
+      },
+      {
+        "image": "properties/hoima-road/04.webp",
+        "source": "Luxurious Crystal Chandelier Ceiling.png",
+        "label": "Chandelier and ceiling detail"
+      },
+      {
+        "image": "properties/hoima-road/05.webp",
+        "source": "Modern Black-and-White Tiled Bathroom.png",
+        "label": "Tiled bathroom and shower"
+      },
+      {
+        "image": "properties/hoima-road/06.webp",
+        "source": "Modern Wood-Framed Bathroom Entry.png",
+        "label": "Bathroom entrance"
+      },
+      {
+        "image": "properties/hoima-road/07.webp",
+        "source": "Modern Empty Room with Warm Sconce.png",
+        "label": "Room with wall lighting"
+      }
+    ],
+    "tag": "Hoima Road · Ready land title · UGX 480 million",
+    "description": "Discover an attractively priced home for sale along Hoima Road, offered at UGX 480 million with a ready land title, as supplied by the seller. The interior photos show decorative ceilings, recessed lighting, tiled floors, a fitted vanity and a tiled bathroom. Contact Exaggerate Living to arrange a viewing, confirm the exact location and review the land title documents. Photos have been digitally cleaned from the supplied images; verify finishes and condition in person.",
+    "facts": [
+      [
+        "Land title",
+        "Ready (seller supplied)"
+      ]
+    ]
+  },
+  {
     "id": "EL-006",
     "slug": "school-for-sale",
     "name": "Primary & Secondary School for Sale",
