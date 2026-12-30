@@ -78,46 +78,46 @@ window.PROPERTIES = [
     "location": "Matugga Town",
     "land": "12 decimals (50 ft × 100 ft, as advertised)",
     "title": "Ready land title (as advertised)",
-    "image": "properties/matugga/01.webp",
+    "image": "properties/matugga/04.webp",
     "photos": [
       {
+        "image": "properties/matugga/04.webp",
+        "source": "Modern Beige Stucco House Entrance.png",
+        "label": "AI-cleaned front entrance and veranda"
+      },
+      {
         "image": "properties/matugga/01.webp",
-        "source": "60413.png",
-        "label": "Front entrance and covered veranda"
+        "source": "Sunny Architectural House Exterior.png",
+        "label": "AI-cleaned veranda and side compound"
       },
       {
         "image": "properties/matugga/05.webp",
-        "source": "60414.png",
-        "label": "House-side courtyard and tree"
+        "source": "Sunlit Courtyard with Lush Greenery.png",
+        "label": "AI-cleaned courtyard and tree"
       },
       {
-        "image": "properties/matugga/08.webp",
-        "source": "Shaded Brick Courtyard with Tree.png",
-        "label": "Shaded courtyard and brick boundary wall (digitally cleaned)"
-      },
-      {
-        "image": "properties/matugga/04.webp",
-        "source": "60412.png",
-        "label": "Side passage and stone-facing boundary wall"
-      },
-      {
-        "image": "properties/matugga/06.webp",
-        "source": "60417.png",
-        "label": "Exterior doors and courtyard"
+        "image": "properties/matugga/02.webp",
+        "source": "Elegant Charcoal and Gold Gate Entrance.png",
+        "label": "AI-cleaned gate and perimeter wall"
       },
       {
         "image": "properties/matugga/03.webp",
-        "source": "60415.png",
-        "label": "Veranda, water tank and boundary wall"
+        "source": "Sunlit Courtyard Gravel Pathway.png",
+        "label": "AI-cleaned side passage"
       },
       {
         "image": "properties/matugga/07.webp",
-        "source": "60410.png",
-        "label": "Gate and boundary wall base"
+        "source": "Sunlit Courtyard with Maroon Doors.png",
+        "label": "AI-cleaned exterior doors and courtyard"
+      },
+      {
+        "image": "properties/matugga/06.webp",
+        "source": "Modern Courtyard with Warm Wall Lights.png",
+        "label": "AI-cleaned alternate view of the veranda and side compound"
       }
     ],
     "tag": "Matugga Town · 12 decimals · Ready land title",
-    "description": "Family house for sale in Matugga Town at UGX 250 million. The supplied property advertisement states that the plot measures 12 decimals (50 ft by 100 ft) and has a ready land title. The exterior photographs show a covered veranda, a gated compound, boundary walls and a shaded courtyard. Photos are cropped from the originals to exclude text overlays; the courtyard image has been digitally cleaned. Contact Exaggerate Living to confirm bedroom and bathroom counts, exact plot measurements, title documents and current condition, or arrange a viewing.",
+    "description": "Family house for sale in Matugga Town at UGX 250 million. The supplied property advertisement states that the plot measures 12 decimals (50 ft by 100 ft) and has a ready land title. The exterior photographs show a covered veranda, a gated compound, boundary walls and a shaded courtyard. The gallery contains AI-cleaned versions of the supplied photos; some lighting, finishes, landscaping and other visual details may differ from the actual property. Contact Exaggerate Living to confirm bedroom and bathroom counts, exact plot measurements, title documents and current condition, or arrange a viewing.",
     "facts": [
       [
         "Land title",
