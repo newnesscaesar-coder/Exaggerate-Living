@@ -78,42 +78,42 @@ window.PROPERTIES = [
     "location": "Matugga Town",
     "land": "12 decimals (50 ft × 100 ft, as advertised)",
     "title": "Ready land title (as advertised)",
-    "image": "properties/matugga/04.webp",
+    "image": "properties/matugga/60424.webp",
     "photos": [
       {
-        "image": "properties/matugga/04.webp",
-        "source": "Modern Beige Stucco House Entrance.png",
-        "label": "AI-cleaned front entrance and veranda"
+        "image": "properties/matugga/60424.webp",
+        "source": "60424.png",
+        "label": "Veranda and side compound"
       },
       {
-        "image": "properties/matugga/01.webp",
-        "source": "Sunny Architectural House Exterior.png",
-        "label": "AI-cleaned veranda and side compound"
+        "image": "properties/matugga/60425.webp",
+        "source": "60425.png",
+        "label": "Gate and boundary wall"
       },
       {
-        "image": "properties/matugga/05.webp",
-        "source": "Sunlit Courtyard with Lush Greenery.png",
-        "label": "AI-cleaned courtyard and tree"
+        "image": "properties/matugga/60426.webp",
+        "source": "60426.png",
+        "label": "Side passage"
       },
       {
-        "image": "properties/matugga/02.webp",
-        "source": "Elegant Charcoal and Gold Gate Entrance.png",
-        "label": "AI-cleaned gate and perimeter wall"
+        "image": "properties/matugga/60427.webp",
+        "source": "60427.png",
+        "label": "Front entrance and veranda"
       },
       {
-        "image": "properties/matugga/03.webp",
-        "source": "Sunlit Courtyard Gravel Pathway.png",
-        "label": "AI-cleaned side passage"
+        "image": "properties/matugga/60428.webp",
+        "source": "60428.png",
+        "label": "Courtyard shaded by a tree"
       },
       {
-        "image": "properties/matugga/07.webp",
-        "source": "Sunlit Courtyard with Maroon Doors.png",
-        "label": "AI-cleaned exterior doors and courtyard"
+        "image": "properties/matugga/60429.webp",
+        "source": "60429.png",
+        "label": "Alternate view of veranda and side compound"
       },
       {
-        "image": "properties/matugga/06.webp",
-        "source": "Modern Courtyard with Warm Wall Lights.png",
-        "label": "AI-cleaned alternate view of the veranda and side compound"
+        "image": "properties/matugga/60430.webp",
+        "source": "60430.png",
+        "label": "Exterior doors and courtyard"
       }
     ],
     "tag": "Matugga Town · 12 decimals · Ready land title",
