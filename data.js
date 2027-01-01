@@ -67,6 +67,71 @@ window.PROPERTIES = [
     ]
   },
   {
+    "id": "EL-012",
+    "slug": "2-bedroom-house-kawanda-town",
+    "name": "2 Bedroom House in Kawanda Town",
+    "price": 35000000,
+    "type": "House",
+    "real": true,
+    "beds": 2,
+    "baths": null,
+    "location": "Kawanda Town",
+    "image": "properties/kawanda/01.webp",
+    "photos": [
+      {
+        "image": "properties/kawanda/01.webp",
+        "source": "Sunlit Rustic House Exterior.png",
+        "label": "House exterior"
+      },
+      {
+        "image": "properties/kawanda/02.webp",
+        "source": "Sunlit House and Water Tank Yard.png",
+        "label": "House and water tank yard"
+      },
+      {
+        "image": "properties/kawanda/03.webp",
+        "source": "Sunlit Worn Arched Doorway.png",
+        "label": "Arched doorway"
+      },
+      {
+        "image": "properties/kawanda/04.webp",
+        "source": "Weathered Water Tank by Stucco House.png",
+        "label": "Water tank beside the house"
+      },
+      {
+        "image": "properties/kawanda/05.webp",
+        "source": "Weathered Courtyard House with Water Tank.png",
+        "label": "Courtyard and house exterior"
+      },
+      {
+        "image": "properties/kawanda/06.webp",
+        "source": "Reddish Road and Arched Gate.png",
+        "label": "Road and gated entrance"
+      },
+      {
+        "image": "properties/kawanda/07.webp",
+        "source": "Weathered Gate Along a Tropical Road.png",
+        "label": "Gate and roadside view"
+      }
+    ],
+    "tag": "2 bedrooms · 1 living room · Water and electricity",
+    "description": "Two-bedroom house for sale in Kawanda Town at UGX 35 million. The property has one living room, with water and electricity available as stated by the seller. Contact Exaggerate Living to confirm availability and arrange a viewing. Photos are digitally cleaned from the supplied images; confirm the condition and ownership documents in person.",
+    "facts": [
+      [
+        "Living rooms",
+        "1"
+      ],
+      [
+        "Water",
+        "Available"
+      ],
+      [
+        "Electricity",
+        "Available"
+      ]
+    ]
+  },
+  {
     "id": "EL-011",
     "slug": "family-house-matugga",
     "name": "Family House in Matugga Town",
