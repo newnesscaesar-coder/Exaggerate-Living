@@ -67,6 +67,70 @@ window.PROPERTIES = [
     ]
   },
   {
+    "id": "EL-013",
+    "slug": "house-kasangati-kiti-gayaza-road",
+    "name": "House in Kasangati–Kiti",
+    "price": 230000000,
+    "type": "House",
+    "real": true,
+    "beds": null,
+    "baths": null,
+    "location": "Kasangati–Kiti, Gayaza Road",
+    "land": "12.5 decimals",
+    "title": "Ready land title (seller supplied)",
+    "image": "properties/kasangati-kiti/60975.webp",
+    "photos": [
+      {
+        "image": "properties/kasangati-kiti/60975.webp",
+        "source": "60975.png",
+        "label": "Front exterior and driveway"
+      },
+      {
+        "image": "properties/kasangati-kiti/60976.webp",
+        "source": "60976.png",
+        "label": "Gated compound and parking area"
+      },
+      {
+        "image": "properties/kasangati-kiti/60977.webp",
+        "source": "60977.png",
+        "label": "Covered veranda"
+      },
+      {
+        "image": "properties/kasangati-kiti/60978.webp",
+        "source": "60978.png",
+        "label": "Front facade and garden"
+      },
+      {
+        "image": "properties/kasangati-kiti/60979.webp",
+        "source": "60979.png",
+        "label": "Paved courtyard"
+      },
+      {
+        "image": "properties/kasangati-kiti/60980.webp",
+        "source": "60980.png",
+        "label": "Exterior doors and windows"
+      },
+      {
+        "image": "properties/kasangati-kiti/60981.webp",
+        "source": "60981.png",
+        "label": "Living room"
+      },
+      {
+        "image": "properties/kasangati-kiti/60982.webp",
+        "source": "60982.png",
+        "label": "Dining area"
+      }
+    ],
+    "tag": "Gayaza Road · 12.5 decimals · Ready land title",
+    "description": "House for sale in Kasangati–Kiti along Gayaza Road, offered at UGX 230 million. The seller states that the plot measures 12.5 decimals and has a ready land title. The supplied photographs show a gated, paved compound, covered veranda, living room and dining area. Contact Exaggerate Living to confirm the property details, review the title documents and arrange a viewing.",
+    "facts": [
+      [
+        "Land title",
+        "Ready (seller supplied)"
+      ]
+    ]
+  },
+  {
     "id": "EL-012",
     "slug": "2-bedroom-house-kawanda-town",
     "name": "2 Bedroom House in Kawanda Town",
